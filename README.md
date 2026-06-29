@@ -2,6 +2,8 @@
 
 A 4-minute deepfake video summarizing everything Cloudflare shipped during [Agents Week](https://blog.cloudflare.com/welcome-to-agents-week/) (April 2026). Twenty blog posts in five days. Too much to keep up with, so I deployed a deepfake version of myself to give you the scoop.
 
+[![Agents Week FOMO demo](demo-thumb.jpg)](demo.mp4)
+
 ## How this was made
 
 This entire project was built in a single [OpenCode](https://opencode.ai) session. Here's the story.
